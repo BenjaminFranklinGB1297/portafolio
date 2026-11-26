@@ -86,6 +86,10 @@
 
 			<dl class="mt-8 space-y-6 font-mono text-xs">
 				<div>
+					<dt class="uppercase tracking-[0.16em] text-muted">Nombre</dt>
+					<dd class="mt-1.5 leading-relaxed text-text">Franklin Erik</dd>
+				</div>
+				<div>
 					<dt class="uppercase tracking-[0.16em] text-muted">Origen</dt>
 					<dd class="mt-1.5 leading-relaxed text-text">Ingeniería mecatrónica</dd>
 				</div>

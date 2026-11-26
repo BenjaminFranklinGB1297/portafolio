@@ -61,10 +61,10 @@
 </script>
 
 <svelte:head>
-	<title>Full Stack Developer | Portafolio</title>
+	<title>Franklin Erik | Full Stack Developer</title>
 	<meta
 		name="description"
-		content="Full Stack Developer especializado en sistemas empresariales: Python, Django, PostgreSQL y SvelteKit, del requerimiento a producción."
+		content="Franklin Erik, Full Stack Developer especializado en sistemas empresariales: Python, Django, PostgreSQL y SvelteKit, del requerimiento a producción."
 	/>
 </svelte:head>
 
@@ -82,7 +82,7 @@
 		<div>
 			<p class="rise flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-accent">
 				<span class="h-px w-8 bg-accent metallic" aria-hidden="true"></span>
-				Full Stack Developer · Software Engineer
+				Franklin Erik · Full Stack Developer
 			</p>
 
 			<h1 class="rise mt-7 max-w-3xl text-[clamp(2.25rem,5vw,3.75rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-heading [animation-delay:50ms]">
