@@ -16,7 +16,7 @@
 					target="_blank"
 					rel="noopener noreferrer"
 					aria-label="GitHub"
-					class="inline-flex size-9 items-center justify-center rounded border border-border text-muted transition-colors duration-150 hover:border-accent/50 hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+					class="group inline-flex size-9 items-center justify-center rounded border border-border text-muted transition-colors duration-150 hover:border-accent/50 hover:bg-accent-soft hover:text-accent focus-visible:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none"
 				>
 					<SocialIcon name="github" />
 				</a>
@@ -27,7 +27,7 @@
 					target="_blank"
 					rel="noopener noreferrer"
 					aria-label="WhatsApp"
-					class="inline-flex size-9 items-center justify-center rounded border border-border text-muted transition-colors duration-150 hover:border-accent/50 hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+					class="group inline-flex size-9 items-center justify-center rounded border border-border text-muted transition-colors duration-150 hover:border-accent/50 hover:bg-accent-soft hover:text-accent focus-visible:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none"
 				>
 					<SocialIcon name="whatsapp" />
 				</a>

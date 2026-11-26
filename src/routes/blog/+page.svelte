@@ -30,8 +30,7 @@
 	</h1>
 
 	<p class="mt-5 max-w-2xl text-base leading-relaxed text-muted">
-		Artículos sobre producto, arquitectura y los problemas reales que aparecen cuando un sistema
-		empresarial deja de ser un prototipo y empieza a sostener una operación.
+		Cuando un sistema empresarial deja de ser un prototipo y empieza a sostener una operación.
 	</p>
 </section>
 
@@ -44,9 +43,9 @@
 				<li>
 					<a
 						href={resolve('/blog/[slug]', { slug: post.slug })}
-						class="group flex items-center gap-4 py-5 transition-colors duration-150 hover:bg-surface/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:gap-6"
+						class="group flex items-center gap-4 border-l-2 border-transparent py-5 pl-4 transition-colors duration-150 hover:border-accent/60 hover:bg-surface/60 focus-visible:border-accent/60 focus-visible:bg-surface/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none sm:gap-6 sm:pl-5"
 					>
-						<div class="h-16 w-24 shrink-0 overflow-hidden rounded border border-border bg-bg sm:h-20 sm:w-36">
+						<div class="h-24 w-24 shrink-0 overflow-hidden rounded border border-border bg-bg sm:h-28 sm:w-36">
 							<img
 								src={data.covers[post.slug] ?? data.placeholder}
 								alt=""
@@ -55,7 +54,7 @@
 						</div>
 
 						<div class="min-w-0 flex-1">
-							<div class="flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.14em] text-muted sm:text-xs">
+							<div class="flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.14em] tabular-nums text-muted sm:text-xs">
 								<span>{String(index + 1).padStart(2, '0')}</span>
 								<span class="h-px w-6 bg-border" aria-hidden="true"></span>
 								<span>{formatDate(post.date)}</span>

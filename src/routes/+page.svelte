@@ -74,18 +74,18 @@
 		class="pointer-events-none absolute inset-0 opacity-[0.03] [background-image:linear-gradient(to_right,var(--color-text)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-text)_1px,transparent_1px)] [background-size:64px_64px]"
 	></div>
 
-	<div class="rise relative grid gap-12 pb-16 pt-16 sm:pb-20 sm:pt-24 lg:grid-cols-[1.5fr_0.8fr] lg:items-end lg:gap-16">
+	<div class="relative grid gap-12 pb-16 pt-16 sm:pb-20 sm:pt-24 lg:grid-cols-[1.5fr_0.8fr] lg:items-end lg:gap-16">
 		<div>
-			<p class="flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-accent">
+			<p class="rise flex items-center gap-3 font-mono text-xs uppercase tracking-[0.18em] text-accent">
 				<span class="h-px w-8 bg-accent metallic" aria-hidden="true"></span>
 				Full Stack Developer · Software Engineer
 			</p>
 
-			<h1 class="mt-7 max-w-3xl text-[clamp(2.25rem,5vw,3.75rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-heading">
+			<h1 class="rise mt-7 max-w-3xl text-[clamp(2.25rem,5vw,3.75rem)] font-semibold leading-[1.05] tracking-[-0.03em] text-heading [animation-delay:50ms]">
 				Construyo el software que sostiene una <span class="text-accent">operación.</span>
 			</h1>
 
-			<p class="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+			<p class="rise mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg [animation-delay:100ms]">
 				Desarrollo soluciones empresariales a medida con tecnologías modernas: APIs con Python y Django, PostgreSQL, SvelteKit, Docker y Cloud.
 
 				Desarrollo y Customización de software empresarial dentro del ecosistema Odoo.
@@ -93,7 +93,7 @@
 				Actualmente, desarrollo soluciones basadas en IA: RAG, agentes inteligentes e integración de LLMs.
 			</p>
 
-			<div class="mt-9 flex flex-wrap items-center gap-3">
+			<div class="rise mt-9 flex flex-wrap items-center gap-3 [animation-delay:150ms]">
 				<a
 					href={resolve('/labs')}
 					class="group inline-flex items-center gap-2 rounded border border-accent px-5 py-2.5 text-sm font-medium text-accent transition-colors duration-150 hover:bg-accent hover:metallic hover:text-on-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
@@ -103,7 +103,7 @@
 				</a>
 				<a
 					href={resolve('/blog/[slug]', { slug: 'decidir-que-construir' })}
-					class="inline-flex items-center gap-2 rounded border border-border px-5 py-2.5 text-sm text-muted transition-colors duration-150 hover:border-accent/50 hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+					class="inline-flex items-center gap-2 rounded border border-border px-5 py-2.5 text-sm text-muted transition-colors duration-150 hover:border-accent/50 hover:bg-accent-soft hover:text-text focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
 				>
 					Mi enfoque
 				</a>
@@ -144,7 +144,7 @@
 				<h3 class="text-sm font-medium text-heading">{group.label}</h3>
 				<ul class="mt-3 flex flex-wrap gap-2">
 					{#each group.items as item (item.name)}
-						<li class="inline-flex items-center gap-2 rounded border border-border bg-surface px-3 py-2 text-sm text-muted transition-colors duration-150 hover:border-accent/50 hover:text-text">
+						<li class="inline-flex items-center gap-2 rounded border border-border bg-surface px-3 py-2 text-sm text-muted transition-colors duration-150 hover:border-accent/50 hover:bg-accent-soft hover:text-text">
 							<img src={item.icon} alt="" class="size-4" />
 							<span>{item.name}</span>
 						</li>
@@ -165,8 +165,9 @@
 	{#if featured}
 		<a
 			href={resolve('/labs/[slug]', { slug: featured.slug })}
-			class="group mt-9 block rounded-lg border border-border bg-surface p-6 transition-[border-color,transform] duration-150 hover:-translate-y-0.5 hover:border-accent/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+			class="group relative mt-9 block rounded-lg border border-border bg-surface p-6 transition-[border-color,transform] duration-150 hover:-translate-y-0.5 hover:border-accent/50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none motion-reduce:hover:translate-y-0"
 		>
+			<span class="metallic pointer-events-none absolute inset-x-6 top-0 h-px opacity-60" aria-hidden="true"></span>
 			<div class="flex items-start justify-between gap-6">
 				<div>
 					<p class="font-mono text-xs uppercase tracking-[0.16em] text-muted">

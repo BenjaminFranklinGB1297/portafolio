@@ -24,9 +24,9 @@
 			<li>
 				<a
 					href={resolve('/labs/[slug]', { slug: project.slug })}
-					class="group flex items-center gap-4 py-5 transition-colors duration-150 hover:bg-surface/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:gap-6"
+					class="group flex items-center gap-4 border-l-2 border-transparent py-5 pl-4 transition-colors duration-150 hover:border-accent/60 hover:bg-surface/60 focus-visible:border-accent/60 focus-visible:bg-surface/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent motion-reduce:transition-none sm:gap-6 sm:pl-5"
 				>
-					<div class="h-16 w-24 shrink-0 overflow-hidden rounded border border-border bg-bg sm:h-20 sm:w-36">
+					<div class="h-24 w-24 shrink-0 overflow-hidden rounded border border-border bg-bg sm:h-30 sm:w-30">
 						<img
 							src={data.covers[project.slug] ?? data.placeholder}
 							alt=""

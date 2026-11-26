@@ -29,7 +29,23 @@
   );
 }
 
-html { background: var(--color-bg); color: var(--color-text); }
+html { background: var(--color-bg); color: var(--color-text); color-scheme: dark; }
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-heading);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 
 .prose {
   --tw-prose-body: var(--color-muted);
@@ -53,6 +69,7 @@ html { background: var(--color-bg); color: var(--color-text); }
 
 .prose :where(h2, h3):not(:where([class~='not-prose'] *)) {
   letter-spacing: -0.01em;
+  scroll-margin-top: 5rem;
 }
 
 .prose :where(a):not(:where([class~='not-prose'] *)) {
