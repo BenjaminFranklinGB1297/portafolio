@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import { formatDate } from '#lib/utils/dates';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -17,10 +18,12 @@
 </p>
 
 {#if data.projects.length === 0}
-	<p class="text-muted">Todavía no hay proyectos publicados.</p>
+	<div class="rounded border border-border bg-surface/40 px-5 py-8 text-sm text-muted">
+		Todavía no hay proyectos publicados.
+	</div>
 {:else}
 	<ul class="divide-y divide-border border-y border-border">
-		{#each data.projects as project (project.slug)}
+		{#each data.projects as project, index (project.slug)}
 			<li>
 				<a
 					href={resolve('/labs/[slug]', { slug: project.slug })}
@@ -35,7 +38,12 @@
 					</div>
 
 					<div class="min-w-0 flex-1">
-						<h2 class="text-base font-semibold leading-snug tracking-tight text-heading transition-colors duration-150 group-hover:text-accent sm:text-lg">
+						<div class="flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.14em] tabular-nums text-muted sm:text-xs">
+							<span>{String(index + 1).padStart(2, '0')}</span>
+							<span class="h-px w-6 bg-border" aria-hidden="true"></span>
+							<span>{formatDate(project.date)}</span>
+						</div>
+						<h2 class="mt-2 text-base font-semibold leading-snug tracking-tight text-heading transition-colors duration-150 group-hover:text-accent sm:text-lg">
 							{project.title}
 						</h2>
 						<p class="mt-1 line-clamp-2 text-sm leading-relaxed text-muted">{project.summary}</p>

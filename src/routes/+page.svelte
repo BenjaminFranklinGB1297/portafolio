@@ -73,6 +73,10 @@
 		aria-hidden="true"
 		class="pointer-events-none absolute inset-0 opacity-[0.03] [background-image:linear-gradient(to_right,var(--color-text)_1px,transparent_1px),linear-gradient(to_bottom,var(--color-text)_1px,transparent_1px)] [background-size:64px_64px]"
 	></div>
+	<div
+		aria-hidden="true"
+		class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_28%_18%,var(--color-accent-soft),transparent_60%)] opacity-60"
+	></div>
 
 	<div class="relative grid gap-12 pb-16 pt-16 sm:pb-20 sm:pt-24 lg:grid-cols-[1.5fr_0.8fr] lg:items-end lg:gap-16">
 		<div>

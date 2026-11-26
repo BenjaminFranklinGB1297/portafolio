@@ -1,15 +1,11 @@
 <script lang="ts">
 	import Giscus from '#lib/components/blog/Giscus.svelte';
 	import BackLink from '#lib/components/layout/BackLink.svelte';
+	import { formatDate } from '#lib/utils/dates';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
 	const Content = $derived(data.content);
-
-	const formatDate = (date: string) =>
-		new Intl.DateTimeFormat('es', { day: '2-digit', month: 'long', year: 'numeric' })
-			.format(new Date(date))
-			.toUpperCase();
 </script>
 
 <svelte:head>
@@ -32,7 +28,7 @@
 	<p class="mt-5 max-w-2xl text-base leading-relaxed text-muted">{data.meta.summary}</p>
 
 	<div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
-		<span class="font-mono text-xs uppercase tracking-[0.14em] text-muted">{formatDate(data.meta.date)}</span>
+		<span class="font-mono text-xs uppercase tracking-[0.14em] text-muted">{formatDate(data.meta.date, 'long')}</span>
 		<ul class="flex flex-wrap gap-2">
 			{#each data.meta.tags as tag (tag)}
 				<li class="rounded border border-border px-2 py-0.5 font-mono text-xs text-muted">

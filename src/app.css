@@ -1,3 +1,5 @@
+@import '@fontsource-variable/inter/wght.css';
+@import '@fontsource-variable/jetbrains-mono/wght.css';
 @import 'tailwindcss';
 @plugin '@tailwindcss/typography';
 
@@ -14,8 +16,8 @@
   --color-accent-deep: #526D82;
   --color-accent-soft: rgb(167 196 216 / 0.12);
   --color-on-accent: #0b0d10;
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
 }
 
 @utility metallic {

@@ -1,14 +1,9 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import { formatDate } from '#lib/utils/dates';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
-
-	const formatDate = (date: string) =>
-		new Intl.DateTimeFormat('es', { day: '2-digit', month: 'short', year: 'numeric' })
-			.format(new Date(date))
-			.replace('.', '')
-			.toUpperCase();
 </script>
 
 <svelte:head>
@@ -36,7 +31,9 @@
 
 <section class="py-12 sm:py-16">
 	{#if data.posts.length === 0}
-		<p class="text-muted">Todavía no hay posts publicados.</p>
+		<div class="rounded border border-border bg-surface/40 px-5 py-8 text-sm text-muted">
+			Todavía no hay posts publicados.
+		</div>
 	{:else}
 		<ul class="divide-y divide-border border-y border-border">
 			{#each data.posts as post, index (post.slug)}

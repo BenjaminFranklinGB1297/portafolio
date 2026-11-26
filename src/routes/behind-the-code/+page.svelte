@@ -28,7 +28,7 @@
 		},
 		{
 			title: 'Gym y calistenia',
-			description: 'Mantenerme fuerte y saludable para estar lúcido durante mis proyectos y siempre'
+			description: 'Mantenerme fuerte y saludable para estar lúcido durante mis proyectos y siempre.'
 		}
 	];
 
