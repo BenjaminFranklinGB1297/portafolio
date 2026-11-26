@@ -1,0 +1,56 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+	import type { PageData } from './$types';
+
+	let { data }: { data: PageData } = $props();
+</script>
+
+<svelte:head>
+	<title>Labs</title>
+	<meta name="description" content="Proyectos y experimentos escritos como casos de estudio." />
+</svelte:head>
+
+<h1 class="mb-2 text-3xl font-semibold text-heading">Labs</h1>
+<p class="mb-8 max-w-2xl text-muted">
+	Proyectos y experimentos escritos como casos de estudio: problema, solución, stack y
+	resultado.
+</p>
+
+{#if data.projects.length === 0}
+	<p class="text-muted">Todavía no hay proyectos publicados.</p>
+{:else}
+	<ul class="divide-y divide-border border-y border-border">
+		{#each data.projects as project (project.slug)}
+			<li>
+				<a
+					href={resolve('/labs/[slug]', { slug: project.slug })}
+					class="group flex items-center gap-4 py-5 transition-colors duration-150 hover:bg-surface/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent sm:gap-6"
+				>
+					<div class="h-16 w-24 shrink-0 overflow-hidden rounded border border-border bg-bg sm:h-20 sm:w-36">
+						<img
+							src={data.covers[project.slug] ?? data.placeholder}
+							alt=""
+							class="size-full object-cover opacity-80 transition-transform duration-200 group-hover:scale-[1.02] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+						/>
+					</div>
+
+					<div class="min-w-0 flex-1">
+						<h2 class="text-base font-semibold leading-snug tracking-tight text-heading transition-colors duration-150 group-hover:text-accent sm:text-lg">
+							{project.title}
+						</h2>
+						<p class="mt-1 line-clamp-2 text-sm leading-relaxed text-muted">{project.summary}</p>
+						<ul class="mt-3 flex flex-wrap gap-2">
+							{#each project.stack as item (item)}
+								<li class="rounded border border-border px-2 py-0.5 font-mono text-xs text-muted">
+									{item}
+								</li>
+							{/each}
+						</ul>
+					</div>
+
+					<span aria-hidden="true" class="hidden shrink-0 font-mono text-lg text-muted transition-transform duration-150 group-hover:translate-x-0.5 group-hover:text-accent motion-reduce:transition-none sm:inline">→</span>
+				</a>
+			</li>
+		{/each}
+	</ul>
+{/if}

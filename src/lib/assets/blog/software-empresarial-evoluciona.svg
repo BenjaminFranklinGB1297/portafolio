@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+	<rect width="640" height="360" fill="#14181d" />
+	<path d="M0 88H640M0 180H640M0 272H640M160 0V360M320 0V360M480 0V360" stroke="#232a32" stroke-width="1" />
+	<path d="M96 44H128" stroke="#8FC7C3" stroke-width="2" />
+	<path d="M70 174H94M146 174H170M246 174H270M322 174H346M422 174H446M498 174H522" stroke="#8b949e" stroke-width="1" />
+	<path d="M598 174H576M576 174V244H416M416 244V212" stroke="#8FC7C3" stroke-width="1" stroke-dasharray="4 4" />
+	<rect x="10" y="146" width="60" height="56" rx="6" stroke="#232a32" stroke-width="1" />
+	<rect x="94" y="146" width="76" height="56" rx="6" fill="#1c1f23" stroke="#8FC7C3" stroke-width="1" />
+	<rect x="194" y="146" width="76" height="56" rx="6" fill="#1c1f23" stroke="#232a32" stroke-width="1" />
+	<rect x="294" y="146" width="76" height="56" rx="6" fill="#1c1f23" stroke="#232a32" stroke-width="1" />
+	<rect x="394" y="146" width="76" height="56" rx="6" fill="#1c1f23" stroke="#232a32" stroke-width="1" />
+	<rect x="494" y="146" width="76" height="56" rx="6" fill="#1c1f23" stroke="#232a32" stroke-width="1" />
+	<path d="M24 170H52M24 180H44" stroke="#8b949e" stroke-width="1" />
+	<path d="M108 170H156M108 180H142" stroke="#8FC7C3" stroke-width="1" />
+	<path d="M208 170H256M208 180H238" stroke="#8b949e" stroke-width="1" />
+	<path d="M308 170H356M308 180H342" stroke="#8b949e" stroke-width="1" />
+	<path d="M408 170H456M408 180H438" stroke="#8b949e" stroke-width="1" />
+	<path d="M508 170H556M508 180H530" stroke="#8b949e" stroke-width="1" />
+	<path d="M70 246H570" stroke="#232a32" stroke-width="1" />
+	<path d="M70 246H162" stroke="#8FC7C3" stroke-width="2" />
+</svg>
